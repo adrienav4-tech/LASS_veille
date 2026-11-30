@@ -15,6 +15,53 @@
     ]
   },
   {
+    "title": "Semantic Sound Separation with Latent Mixture Invariant Training",
+    "authors": [
+      "Dimitrios Bralios",
+      "Henry Li",
+      "Robin Scheibler",
+      "Arnaud Doucet",
+      "John R. Hershey"
+    ],
+    "date": "2026-11-27",
+    "summary": "Unsupervised audio source separation via Mixture Invariant Training (MixIT) enables training on unlabeled acoustic mixtures, but lacks semantic grounding and is vulnerable to over-separation. Conversely, text-conditional source separation achieves strong semantic control but requires supervised single-source audio-text pairs and manual text prompts at inference. In this work, we propose latent MixIT, a prompt-free, mixture-supervised framework for learning source-specific semantic embeddings directly from audio mixtures. By extending the standard waveform MixIT objective to a pre-trained audio",
+    "url": "http://arxiv.org/abs/2611.37874v1",
+    "source": "arxiv",
+    "tags": []
+  },
+  {
+    "title": "SoundVote: Selecting Test-Time Transformations for Reliable Audio Event Detection",
+    "authors": [
+      "Manas Satish Bedmutha",
+      "Tanvi Kandepuneni",
+      "Bhawana Chhaglani"
+    ],
+    "date": "2026-11-27",
+    "summary": "Pretrained audio foundation models can detect diverse audio events without task-specific fine-tuning, but they suffer from prediction instability and reliability challenges. We present SoundVote, which combines event labels from selected transformations of the same recording using voting and logistic regression. We evaluate pitch shifting, time stretching, gain changes, and time and frequency masking with SenseVoiceSmall and Qwen2-Audio on five human non-speech event classes: breathing, crying, coughing, sneezing, and laughter. On ESC-50, nine-view voting improves SenseVoiceSmall accuracy from",
+    "url": "http://arxiv.org/abs/2611.36761v1",
+    "source": "arxiv",
+    "tags": [
+      "LASS",
+      "Speech"
+    ]
+  },
+  {
+    "title": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+    "authors": [
+      "Rasmus Torp",
+      "Manzi Fabrice Niyigaba",
+      "Adam Breuer"
+    ],
+    "date": "2026-11-26",
+    "summary": "In this paper, we introduce query-free attacks that manipulate models across the diverse universe of audio AI by exploiting their common CLAP dependency, without accessing or querying them. Public Contrastive Language-Audio Pretraining (CLAP) models are widely reused as input audio encoders across otherwise independent systems for audio classification, generation, retrieval, captioning, and question answering. We study a query-free threat model where an adversary has white-box access only to the public CLAP checkpoints, but no access or queries to the target model and no knowledge of its task,",
+    "url": "http://arxiv.org/abs/2611.35515v1",
+    "source": "arxiv",
+    "tags": [
+      "LASS",
+      "CLAP"
+    ]
+  },
+  {
     "title": "Who Plays What: Same-Instrument Music Separation from Video",
     "authors": [
       "Abhinaba Roy",
@@ -1734,8 +1781,8 @@
       "Hyung-Min Park"
     ],
     "date": "2026-03-31",
-    "summary": "Speech separation in realistic acoustic environments remains challenging because overlapping speakers, background noise, and reverberation must be resolved simultaneously. Although recent time-frequency (TF) domain models have shown strong performance, most still rely on late-split architectures, where speaker disentanglement is deferred to the final stage, creating an information bottleneck and weakening discriminability under adverse conditions. To address this issue, we propose SR-CorrNet, an asymmetric encoder-decoder framework that introduces the separation-reconstruction (SepRe) strategy",
-    "url": "http://arxiv.org/abs/2603.29097v2",
+    "summary": "Speech separation in realistic acoustic environments remains challenging because overlapping speakers, background noise, and reverberation must be resolved simultaneously. Although recent time-frequency (TF) domain models have shown strong performance, most still rely on late-split architectures, where speaker disentanglement is deferred to the final stage, which can limit speaker-discriminative modeling under adverse conditions. To address this issue, we propose SR-CorrNet, an asymmetric encoder-decoder framework that introduces the separation-reconstruction (SepRe) strategy into a TF dual-pa",
+    "url": "http://arxiv.org/abs/2603.29097v3",
     "source": "arxiv",
     "tags": [
       "Speech"

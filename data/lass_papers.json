@@ -4545,13 +4545,14 @@
     "authors": [
       "Han Yin",
       "Yang Xiao",
-      "Jisheng Bai",
+      "Ji-Sheng Bai",
       "Rohan Kumar Das"
     ],
     "date": "2024-11-02",
-    "summary": "Sound Event Detection (SED) is challenging in noisy environments where overlapping sounds obscure target events. Language-queried audio source separation (LASS) aims to isolate the target sound events from a noisy clip. However, this approach can fail when the exact target sound is unknown, particularly in noisy test sets, leading to reduced performance. To address this issue, we leverage the capabilities of large language models (LLMs) to analyze and summarize acoustic data. By using LLMs to identify and select specific noise types, we implement a noise augmentation method for noise-robust fi",
-    "url": "http://arxiv.org/abs/2411.01174v2",
-    "source": "arxiv",
+    "summary": "Sound Event Detection (SED) is challenging in noisy environments where overlapping sounds obscure target events. Language-queried audio source separation (LASS) aims to isolate the target sound events from a noisy clip. However, this approach can fail when the exact target sound is unknown, particularly in noisy test sets, leading to reduced performance. To address this issue, we leverage the capabilities of large language models (LLMs) to analyze and summarize acoustic data. By using LLMs to id",
+    "url": "https://arxiv.org/abs/2411.01174",
+    "source": "semantic",
+    "venue": "2025 IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW)",
     "tags": [
       "LASS"
     ]

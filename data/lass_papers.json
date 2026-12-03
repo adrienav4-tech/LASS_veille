@@ -15,6 +15,35 @@
     ]
   },
   {
+    "title": "TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation",
+    "authors": [
+      "Bohan Liu",
+      "Tianhua Li",
+      "Chenda Li",
+      "Wangyou Zhang",
+      "Yanmin Qian"
+    ],
+    "date": "2026-11-29",
+    "summary": "The acoustic diversity of universal sound separation (USS) calls for models that balance capacity and computational cost. We propose TF-MoE-USS with two complementary contributions. First, we extend TF-MoE from speech separation to USS, using its load-balanced time- and frequency-axis routing to expand model capacity with limited additional computation. Second, we introduce event-supervised mixture-level routing, which uses source-event labels to guide expert selection during training and complements acoustic routing with mixture-level semantic information. Both routing mechanisms use top-1 ex",
+    "url": "http://arxiv.org/abs/2611.39830v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech"
+    ]
+  },
+  {
+    "title": "Unsupervised Spatiotemporal Source Separation of Dolphin Whistles in Passive Acoustic Monitoring",
+    "authors": [
+      "Lixing Chen",
+      "Roee Diamant"
+    ],
+    "date": "2026-11-28",
+    "summary": "Estimating the biomass of dolphins is an essential tool for assessing the health of the marine environment. For long-term analysis, biomass can be evaluated by processing dolphin whistles. However, these whistles often overlap in time, so that a pod of dolphins can generate hundreds of whistles. As a result, it is challenging to estimate the number of dolphins. We present the first unsupervised clustering approach for source separation of dolphin whistles within a small pod of around 10 individuals. Rather than relying on the structure of the signal, our clustering method leverages the spatial",
+    "url": "http://arxiv.org/abs/2611.38815v1",
+    "source": "arxiv",
+    "tags": []
+  },
+  {
     "title": "Semantic Sound Separation with Latent Mixture Invariant Training",
     "authors": [
       "Dimitrios Bralios",
@@ -3828,12 +3857,12 @@
       "Yangfei Xu"
     ],
     "date": "2025-06-20",
-    "summary": "Language-queried Audio Separation (LASS) employs linguistic queries to isolate target sounds based on semantic descriptions. However, existing methods face challenges in aligning complex auditory features with linguistic context while preserving separation precision. Current research efforts focus primarily on text description augmentation and architectural innovations, yet the potential of integrating pre-trained self-supervised learning (SSL) audio models and Contrastive Language-Audio Pretrai",
-    "url": "https://arxiv.org/abs/2506.16833",
-    "source": "semantic",
-    "venue": "arXiv.org",
+    "summary": "Language-queried Audio Separation (LASS) employs linguistic queries to isolate target sounds based on semantic descriptions. However, existing methods face challenges in aligning complex auditory features with linguistic context while preserving separation precision. Current research efforts focus primarily on text description augmentation and architectural innovations, yet the potential of integrating pre-trained self-supervised learning (SSL) audio models and Contrastive Language-Audio Pretraining (CLAP) frameworks, capable of extracting cross-modal audio-text relationships, remains underexp",
+    "url": "http://arxiv.org/abs/2506.16833v1",
+    "source": "arxiv",
     "tags": [
       "LASS",
+      "CLAP",
       "Diffusion"
     ]
   },

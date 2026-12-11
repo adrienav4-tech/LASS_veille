@@ -15,6 +15,37 @@
     ]
   },
   {
+    "title": "Learning Acoustic Scene Decomposition",
+    "authors": [
+      "Yiduo Hao",
+      "Zitong Lan",
+      "Mingmin Zhao"
+    ],
+    "date": "2026-12-10",
+    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all components jointly. Our key idea is that a correct decomposition, when re-rendered through the known ac",
+    "url": "http://arxiv.org/abs/2612.17263v1",
+    "source": "arxiv",
+    "tags": [
+      "Diffusion"
+    ]
+  },
+  {
+    "title": "Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures",
+    "authors": [
+      "Zhenghao Hua",
+      "Mengqi Zhang",
+      "Zhumin Chen",
+      "Pengjie Ren"
+    ],
+    "date": "2026-12-10",
+    "summary": "Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of coherent sound-producing units in a mixture before semantic binding. We introduce TriP, a Tri-stage Perceive-Propose-Pick framework that realizes residual proposal pursuit. At each recursive iteration of TriP, Perceive encodes the c",
+    "url": "http://arxiv.org/abs/2612.16224v1",
+    "source": "arxiv",
+    "tags": [
+      "Music"
+    ]
+  },
+  {
     "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
     "authors": [
       "Sk Ahammad Fahad",

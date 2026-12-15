@@ -15,6 +15,24 @@
     ]
   },
   {
+    "title": "Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset",
+    "authors": [
+      "Saim Ahmed Emon",
+      "Md. Mahim Babu",
+      "Md. Mehedy Abu Hasan Alvi",
+      "Akif Islam",
+      "Raufun Nahar",
+      "Md. Ekramul Hamid"
+    ],
+    "date": "2026-12-11",
+    "summary": "Reliable separation of overlapping Bengali speech remains challenging because existing pretrained systems are developed primarily on English corpora, while Bengali-specific separation resources remain scarce. To the best of our knowledge, this work introduces BanglaMix-v1, the first dedicated Bengali speech-separation dataset. It comprises 156 speakers and 49.80 hours of retained source speech, organized into speaker-disjoint partitions with a single two-speaker training configuration and four test variants defined by maximum-overlap caps of 25%, 50%, 75%, and 100%. Among the evaluated pretrai",
+    "url": "http://arxiv.org/abs/2612.18206v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech"
+    ]
+  },
+  {
     "title": "Learning Acoustic Scene Decomposition",
     "authors": [
       "Yiduo Hao",
@@ -870,22 +888,6 @@
     ]
   },
   {
-    "title": "EConv-TasNet: Efficient Conv-TasNet for Effective Speech Separation",
-    "authors": [
-      "Pei-Chun Chang",
-      "Chuan-Yi Liu"
-    ],
-    "date": "2026-09-10",
-    "summary": "Conv-TasNet has served as a strong baseline for time-domain speech separation, and many studies have extended it with advanced architectures such as dual-path networks, U-Nets, and attention mechanisms. However, these methods often introduce high computational cost and complexity, limiting their deployment in resource-constrained scenarios. To address this issue, we propose eConv-TasNet, an efficient variant of Conv-TasNet that improves both effectiveness and efficiency without relying on resource-intensive modules. The proposed model consists of a group-wise early-splitting (GES) module and a",
-    "url": "http://arxiv.org/abs/2609.11342v1",
-    "source": "arxiv",
-    "tags": [
-      "Speech",
-      "Transformer",
-      "U-Net"
-    ]
-  },
-  {
     "title": "Downstream-Task-Aware Unified Source Separation",
     "authors": [
       "Yoshiki Mitsui",
@@ -903,6 +905,22 @@
     "source": "arxiv",
     "tags": [
       "Speech"
+    ]
+  },
+  {
+    "title": "EConv-TasNet: Efficient Conv-TasNet for Effective Speech Separation",
+    "authors": [
+      "Pei-Chun Chang",
+      "Chuan-Yi Liu"
+    ],
+    "date": "2026-09-10",
+    "summary": "Conv-TasNet has served as a strong baseline for time-domain speech separation, and many studies have extended it with advanced architectures such as dual-path networks, U-Nets, and attention mechanisms. However, these methods often introduce high computational cost and complexity, limiting their deployment in resource-constrained scenarios. To address this issue, we propose eConv-TasNet, an efficient variant of Conv-TasNet that improves both effectiveness and efficiency without relying on resource-intensive modules. The proposed model consists of a group-wise early-splitting (GES) module and a",
+    "url": "http://arxiv.org/abs/2609.11342v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech",
+      "Transformer",
+      "U-Net"
     ]
   },
   {

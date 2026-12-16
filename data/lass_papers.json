@@ -15,6 +15,53 @@
     ]
   },
   {
+    "title": "Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC",
+    "authors": [
+      "Xiaoyang Liu",
+      "Shinnosuke Takamichi"
+    ],
+    "date": "2026-12-15",
+    "summary": "Spatial voice conversion (SVC) is a task to convert only the target speaker's voice, preserving spatial information and non-target signals. In this paper, we propose graph neural network-based modeling for SVC. Conventional work introduced a blind source separation, voice conversion (VC), and remix cascade. However, it relies on a known steering vector, and deep learning approaches without it remain largely unexplored. Our method models a multi-microphone scene as a graph, with sources as nodes and propagation as edges. A graph neural network jointly infers clean-source representations and pro",
+    "url": "http://arxiv.org/abs/2612.23586v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech"
+    ]
+  },
+  {
+    "title": "Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics",
+    "authors": [
+      "Julian Miguel von Aspern",
+      "Bruno Defraene",
+      "Anastasios Vafeiadis",
+      "Tim Fingscheidt"
+    ],
+    "date": "2026-12-14",
+    "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quality assessment across representatives of both separation paradigms. We benchmark a broad set of refer",
+    "url": "http://arxiv.org/abs/2612.22063v1",
+    "source": "arxiv",
+    "tags": [
+      "LASS"
+    ]
+  },
+  {
+    "title": "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking",
+    "authors": [
+      "Atoof Shakir",
+      "Florian Grötschla",
+      "Luca A. Lanzendörfer",
+      "Roger Wattenhofer"
+    ],
+    "date": "2026-12-14",
+    "summary": "Cinematic audio source separation, the task of extracting dialogue, music, and effects stems from film soundtracks, is a prerequisite for speech-centric post-production workflows including dubbing, accessibility captioning, and broadcast ASR, yet is limited by the lack of realistic training and evaluation data. Existing synthetic datasets sum stems linearly without production artifacts such as sidechain ducking, where music and effects are attenuated in the presence of speech to protect dialogue intelligibility. Real mixes apply this ducking on the mix bus, so the original stems no longer sum ",
+    "url": "http://arxiv.org/abs/2612.22588v1",
+    "source": "arxiv",
+    "tags": [
+      "Music",
+      "Speech"
+    ]
+  },
+  {
     "title": "Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset",
     "authors": [
       "Saim Ahmed Emon",
@@ -888,6 +935,22 @@
     ]
   },
   {
+    "title": "EConv-TasNet: Efficient Conv-TasNet for Effective Speech Separation",
+    "authors": [
+      "Pei-Chun Chang",
+      "Chuan-Yi Liu"
+    ],
+    "date": "2026-09-10",
+    "summary": "Conv-TasNet has served as a strong baseline for time-domain speech separation, and many studies have extended it with advanced architectures such as dual-path networks, U-Nets, and attention mechanisms. However, these methods often introduce high computational cost and complexity, limiting their deployment in resource-constrained scenarios. To address this issue, we propose eConv-TasNet, an efficient variant of Conv-TasNet that improves both effectiveness and efficiency without relying on resource-intensive modules. The proposed model consists of a group-wise early-splitting (GES) module and a",
+    "url": "http://arxiv.org/abs/2609.11342v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech",
+      "Transformer",
+      "U-Net"
+    ]
+  },
+  {
     "title": "Downstream-Task-Aware Unified Source Separation",
     "authors": [
       "Yoshiki Mitsui",
@@ -905,22 +968,6 @@
     "source": "arxiv",
     "tags": [
       "Speech"
-    ]
-  },
-  {
-    "title": "EConv-TasNet: Efficient Conv-TasNet for Effective Speech Separation",
-    "authors": [
-      "Pei-Chun Chang",
-      "Chuan-Yi Liu"
-    ],
-    "date": "2026-09-10",
-    "summary": "Conv-TasNet has served as a strong baseline for time-domain speech separation, and many studies have extended it with advanced architectures such as dual-path networks, U-Nets, and attention mechanisms. However, these methods often introduce high computational cost and complexity, limiting their deployment in resource-constrained scenarios. To address this issue, we propose eConv-TasNet, an efficient variant of Conv-TasNet that improves both effectiveness and efficiency without relying on resource-intensive modules. The proposed model consists of a group-wise early-splitting (GES) module and a",
-    "url": "http://arxiv.org/abs/2609.11342v1",
-    "source": "arxiv",
-    "tags": [
-      "Speech",
-      "Transformer",
-      "U-Net"
     ]
   },
   {

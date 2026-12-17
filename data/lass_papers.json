@@ -15,6 +15,20 @@
     ]
   },
   {
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "authors": [
+      "Or Tal",
+      "Yossi Adi"
+    ],
+    "date": "2026-12-16",
+    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in ",
+    "url": "http://arxiv.org/abs/2612.27220v1",
+    "source": "arxiv",
+    "tags": [
+      "Music"
+    ]
+  },
+  {
     "title": "Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC",
     "authors": [
       "Xiaoyang Liu",

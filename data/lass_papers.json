@@ -15,6 +15,26 @@
     ]
   },
   {
+    "title": "InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation",
+    "authors": [
+      "Yunkee Chae",
+      "Christoph Boeddeker",
+      "Yoshiki Masuyama",
+      "Julius Richter",
+      "Gordon Wichern",
+      "Jonathan Le Roux"
+    ],
+    "date": "2026-12-19",
+    "summary": "Recent unified models for multi-track music generation and source separation typically assume a fixed, small number of stems or generate each stem sequentially with iterative conditioning updates, introducing additional computational overhead. We propose InterStem, a unified latent diffusion framework that goes beyond predefined stem sets by jointly modeling stems to support total generation, partial generation, and source separation for a variable number of stems. A single weight-shared Diffusion Transformer denoises a variable-size set of stem latents simultaneously, avoiding sequential per-",
+    "url": "http://arxiv.org/abs/2612.31840v1",
+    "source": "arxiv",
+    "tags": [
+      "Music",
+      "Diffusion",
+      "Transformer"
+    ]
+  },
+  {
     "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
     "authors": [
       "Reuben Dunn",

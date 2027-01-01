@@ -15,6 +15,36 @@
     ]
   },
   {
+    "title": "Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation",
+    "authors": [
+      "Shengzhe Fan"
+    ],
+    "date": "2026-12-31",
+    "summary": "When a moving robot arm hears a nearby person speak or clap, inference latency consumes physical execution time under the prior command. Under this deadline pressure, native audio-visual policies and modular speech-separation cascades fail in opposite regimes rather than producing a clean winner. We introduce MidMotion, a simulated 50 Hz ManiSkill3 diagnostic harness and technical report that charges measured synchronous GPU latency directly to command availability. On a one-shot blind suite of 108 paired episodes across four held-out synthetic voices, a pretrained-specialist modular separatio",
+    "url": "http://arxiv.org/abs/2612.49881v1",
+    "source": "arxiv",
+    "tags": [
+      "CLAP",
+      "Speech"
+    ]
+  },
+  {
+    "title": "Robust Streaming ASR with Decoupled Separation and Recognition",
+    "authors": [
+      "Yufeng Yang",
+      "Cheng Yu",
+      "Vahid Ahmadi Kalkhorani",
+      "DeLiang Wang"
+    ],
+    "date": "2026-12-30",
+    "summary": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications. To address these interferences, multi-condition training (MCT) is commonly employed for training an ASR model, but it requires large-scale training data and degrades recognition performance on clean speech. In this work, we propose a decoupled framework that leverages an online speech separation frontend, and a streaming ASR backend trained only on clean speech, for robust streaming ASR. We benchmark the",
+    "url": "http://arxiv.org/abs/2612.49410v1",
+    "source": "arxiv",
+    "tags": [
+      "Speech"
+    ]
+  },
+  {
     "title": "InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation",
     "authors": [
       "Yunkee Chae",
@@ -85,12 +115,13 @@
       "Julian Miguel von Aspern",
       "Bruno Defraene",
       "Anastasios Vafeiadis",
-      "Tim Fingscheidt"
+      "T. Fingscheidt"
     ],
     "date": "2026-12-14",
-    "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quality assessment across representatives of both separation paradigms. We benchmark a broad set of refer",
-    "url": "http://arxiv.org/abs/2612.22063v1",
-    "source": "arxiv",
+    "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quali",
+    "url": "https://arxiv.org/abs/2612.22063",
+    "source": "semantic",
+    "venue": "",
     "tags": [
       "LASS"
     ]
@@ -1152,17 +1183,18 @@
   {
     "title": "FlowSep 2: Self-Supervised Flow Matching for Language-Queried Audio Source Separation",
     "authors": [
-      "Yi Yuan",
-      "Xubo Liu",
+      "Yiitan Yuan",
+      "Xu-Bo Liu",
       "Haohe Liu",
       "Xiyuan Kang",
       "Mark D. Plumbley",
-      "Wenwu Wang"
+      "Wen-Wu Wang"
     ],
     "date": "2026-08-22",
-    "summary": "Language-queried audio source separation (LASS) aims to extract target sources from audio mixtures according to natural language descriptions, offering a flexible and scalable interface for audio source separation. However, most existing LASS methods rely on discriminative, mask-based models, which estimate masks from the input mixture. These methods often over-suppress target sounds or fail to fully separate them, especially when multiple sound events strongly overlap in complex acoustic scenes. In this work, we propose FlowSep2, a text-conditioned flow-matching generative model for LASS. Ins",
-    "url": "http://arxiv.org/abs/2608.22111v2",
-    "source": "arxiv",
+    "summary": "Language-queried audio source separation (LASS) aims to extract target sources from audio mixtures according to natural language descriptions, offering a flexible and scalable interface for audio source separation. However, most existing LASS methods rely on discriminative, mask-based models, which estimate masks from the input mixture. These methods often over-suppress target sounds or fail to fully separate them, especially when multiple sound events strongly overlap in complex acoustic scenes",
+    "url": "https://arxiv.org/abs/2608.22111",
+    "source": "semantic",
+    "venue": "arXiv.org",
     "tags": [
       "LASS"
     ]
@@ -1819,8 +1851,8 @@
   {
     "title": "Domain Partitioning Meets Parameter-Efficient Fine-Tuning: A Novel Method for Improved Language-Queried Audio Source Separation",
     "authors": [
-      "Yinkai Zhang",
-      "Dingbang Zhang",
+      "Yin-Kai Zhang",
+      "Ding-Bang Zhang",
       "Tao Wang",
       "D. Rakhimova",
       "Kai Wang",

@@ -115,13 +115,12 @@
       "Julian Miguel von Aspern",
       "Bruno Defraene",
       "Anastasios Vafeiadis",
-      "T. Fingscheidt"
+      "Tim Fingscheidt"
     ],
     "date": "2026-12-14",
-    "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quali",
-    "url": "https://arxiv.org/abs/2612.22063",
-    "source": "semantic",
-    "venue": "",
+    "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quality assessment across representatives of both separation paradigms. We benchmark a broad set of refer",
+    "url": "http://arxiv.org/abs/2612.22063v1",
+    "source": "arxiv",
     "tags": [
       "LASS"
     ]
@@ -1183,18 +1182,17 @@
   {
     "title": "FlowSep 2: Self-Supervised Flow Matching for Language-Queried Audio Source Separation",
     "authors": [
-      "Yiitan Yuan",
-      "Xu-Bo Liu",
+      "Yi Yuan",
+      "Xubo Liu",
       "Haohe Liu",
       "Xiyuan Kang",
       "Mark D. Plumbley",
-      "Wen-Wu Wang"
+      "Wenwu Wang"
     ],
     "date": "2026-08-22",
-    "summary": "Language-queried audio source separation (LASS) aims to extract target sources from audio mixtures according to natural language descriptions, offering a flexible and scalable interface for audio source separation. However, most existing LASS methods rely on discriminative, mask-based models, which estimate masks from the input mixture. These methods often over-suppress target sounds or fail to fully separate them, especially when multiple sound events strongly overlap in complex acoustic scenes",
-    "url": "https://arxiv.org/abs/2608.22111",
-    "source": "semantic",
-    "venue": "arXiv.org",
+    "summary": "Language-queried audio source separation (LASS) aims to extract target sources from audio mixtures according to natural language descriptions, offering a flexible and scalable interface for audio source separation. However, most existing LASS methods rely on discriminative, mask-based models, which estimate masks from the input mixture. These methods often over-suppress target sounds or fail to fully separate them, especially when multiple sound events strongly overlap in complex acoustic scenes. In this work, we propose FlowSep2, a text-conditioned flow-matching generative model for LASS. Ins",
+    "url": "http://arxiv.org/abs/2608.22111v2",
+    "source": "arxiv",
     "tags": [
       "LASS"
     ]
@@ -3612,10 +3610,9 @@
       "Mounya Elhilali"
     ],
     "date": "2025-09-23",
-    "summary": "Despite recent progress in large-scale sound event detection (SED) systems capable of handling hundreds of sound classes, existing multi-class classification frameworks remain fundamentally limited. They cannot process free-text sound queries, which enable more flexible and user-friendly interaction, and they lack zero-shot capabilities and offer poor few-shot adaptability. Although text-query-based separation methods have been explored, they primarily focus on source separation and are ill-suit",
-    "url": "https://arxiv.org/abs/2509.18606",
-    "source": "semantic",
-    "venue": "IEEE Workshop on Applications of Signal Processing to Audio and Acoustics",
+    "summary": "Despite recent progress in large-scale sound event detection (SED) systems capable of handling hundreds of sound classes, existing multi-class classification frameworks remain fundamentally limited. They cannot process free-text sound queries, which enable more flexible and user-friendly interaction, and they lack zero-shot capabilities and offer poor few-shot adaptability. Although text-query-based separation methods have been explored, they primarily focus on source separation and are ill-suited for SED tasks that require precise temporal localization and efficient detection across large and",
+    "url": "http://arxiv.org/abs/2509.18606v1",
+    "source": "arxiv",
     "tags": [
       "LASS"
     ]
